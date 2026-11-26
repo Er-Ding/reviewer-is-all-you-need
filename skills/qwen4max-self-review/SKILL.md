@@ -134,5 +134,6 @@ python3 scripts/filter.py review/raw/*.md --out review/filtered.md
 
 ## 相关
 
-- 写论文 / 改叙事：[ml-paper-writing](../ml-paper-writing/SKILL.md)、[academic-writing-cs](../academic-writing-cs/SKILL.md)
-- LaTeX 编译与格式问题：[latex-paper-en](../latex-paper-en/SKILL.md)
+- 写论文 / 改叙事：`ml-paper-writing`、`academic-writing-cs`（需单独安装）
+- LaTeX 编译与格式问题：`latex-paper-en`（需单独安装）
+- 本 skill 只做内部一致性检查；它判不了的东西，别让它判。
